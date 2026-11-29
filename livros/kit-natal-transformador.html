@@ -1,8 +1,23 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-6DSL2EMZSL"></script><script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-6DSL2EMZSL');</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Meta Pixel -->
+<script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '2570806596755923');
+  fbq('track', 'PageView');
+  fbq('track', 'ViewContent', {
+    content_name: 'Kit Natal Transformador',
+    content_type: 'product',
+    content_ids: ['L108496819J'],
+    currency: 'BRL',
+    value: 24.90
+  });
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2570806596755923&amp;ev=PageView&amp;noscript=1" alt=""/></noscript>
 <title>Kit Natal Transformador — Trilogia da Transformação | Rede Bolha</title>
 <meta name="description" content="Três livros de Adm. Romário Cruz em um único kit de Natal: HVNR, O Poder da Decisão e Amanhã é Outro Agora. R$ 24,90 — entrega imediata pela Hotmart.">
 <link rel="canonical" href="https://redebolha.com.br/livros/kit-natal-transformador.html">
@@ -327,6 +342,41 @@
       </div>
     </div>
 
+    <!-- Opção em paralelo: livro físico -->
+    <div class="kit-hero" style="background:linear-gradient(135deg,#15130F 0%,#1a1710 60%,#0f0d09 100%);">
+      <div class="kit-hero-inner">
+        <div class="kit-hero-img">
+          <span class="kit-natal-badge" style="background:linear-gradient(135deg,#8F8879,#CFC8BA);color:#0a0e1a;">📦 Para presentear de verdade</span>
+          <img src="/homem-voce-nao-e-ridiculo-capa-frente.jpg"
+               alt="Capa do livro físico Homem, Você Não É Ridículo, de Adm. Romário Cruz"
+               loading="lazy">
+        </div>
+        <div class="kit-hero-body">
+          <p class="kit-hero-sub">Quer o presente em papel?</p>
+          <h2 style="margin:0 0 .5rem;color:#fff;font-size:1.4rem;">Leve o livro físico — Homem, Você Não É Ridículo</h2>
+          <p style="color:rgba(255,255,255,0.65);font-size:0.9rem;line-height:1.6;margin-bottom:1.25rem;">
+            Prefere entregar algo que a pessoa possa segurar nas mãos, embrulhar e abrir no Natal?
+            O livro físico vem com e-book incluso e frete grátis — a mesma primeira obra da Trilogia, só que impressa.
+          </p>
+          <div class="kit-price-box">
+            <span class="kit-price-new" style="font-size:1.8rem;"><sup>R$</sup> 50<span style="font-size:1.2rem">,70</span></span>
+          </div>
+          <a class="kit-btn-hotmart"
+             href="https://go.hotmart.com/R106833548K?dp=1&src=site_kit_natal"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            📦 Garantir o livro físico — R$ 50,70
+          </a>
+          <p style="margin:.4rem 0 0;font-size:.85rem;"><a href="https://www.mercadolivre.com.br/livro-homem-voce-nao-e-ridiculo--romario-cruz/up/MLBU5813724940" rel="noopener" target="_blank" style="color:#c9a227;">Também disponível no Mercado Livre →</a></p>
+          <div class="kit-entrega-info">
+            <span class="kit-entrega-item">Capa impressa</span>
+            <span class="kit-entrega-item">E-book incluso</span>
+            <span class="kit-entrega-item">Frete grátis</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- O que você recebe -->
     <h2>O que está no Kit</h2>
     <p class="lead">Três e-books que se completam. Cada um aborda uma dimensão da transformação masculina — identidade, decisão e recomeço. Para ler em qualquer ordem, mas que fazem mais sentido juntos.</p>
@@ -374,6 +424,39 @@
 
 <script src="/js/vitrine.js" defer></script>
 <script src="/js/vitrine-lateral.js" defer></script>
+
+<!-- Hotmart/Mercado Livre: InitiateCheckout (Meta), begin_checkout (GA4) e evento unificado clique_comprar_livro -->
+<script>
+(function () {
+    var HOTMART = {
+        'L108496819J': { livro: 'Kit Natal Transformador', formato: 'kit_digital', valor: 24.90 },
+        'R106833548K': { livro: 'Homem, Voce Nao E Ridiculo', formato: 'fisico', valor: 50.70 }
+    };
+    document.addEventListener('click', function (e) {
+        var a = e.target.closest('a');
+        if (!a || !a.href) return;
+        if (a.href.indexOf('hotmart.com') > -1) {
+            var m = a.href.match(/hotmart\.com\/([A-Za-z0-9]+)/);
+            var cod = m ? m[1].toUpperCase() : '';
+            var p = HOTMART[cod] || { livro: cod || 'desconhecido', formato: 'desconhecido', valor: 0 };
+            if (typeof fbq === 'function') {
+                fbq('track', 'InitiateCheckout', { content_name: p.livro, content_category: p.formato,
+                    content_ids: [cod], content_type: 'product', value: p.valor, currency: 'BRL' });
+            }
+            if (typeof gtag === 'function') {
+                gtag('event', 'begin_checkout', { currency: 'BRL', value: p.valor,
+                    items: [{ item_id: cod, item_name: p.livro, item_variant: p.formato, price: p.valor, quantity: 1 }] });
+                gtag('event', 'clique_comprar_livro', { canal: 'hotmart', livro: p.livro, pagina: 'kit_natal' });
+            }
+            return;
+        }
+        if (a.href.indexOf('mercadolivre.com') > -1) {
+            if (typeof fbq === 'function') { fbq('trackCustom', 'CliqueMercadoLivre', { content_name: 'Homem, Voce Nao E Ridiculo', value: 50.70, currency: 'BRL' }); }
+            if (typeof gtag === 'function') { gtag('event', 'clique_comprar_livro', { canal: 'mercado_livre', livro: 'Homem, Voce Nao E Ridiculo', pagina: 'kit_natal' }); }
+        }
+    }, true);
+})();
+</script>
 
 </body>
 </html>
